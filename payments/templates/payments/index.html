@@ -1,0 +1,30 @@
+{%extends "payments/base.html"%}
+{% load static %}
+{%block content%}
+
+    <!-- <section class="main-header position-absolute d-none">
+        <header>
+            <img src="{%static 'payments/images/main-header.png' %}" class="img-fluid" alt="">
+        </header>
+    </section>
+    <div class="loader-container">
+        <div class="loader"></div>
+    </div> -->
+    
+    <aside class="social-link">
+        <div class="col-2">
+            <a href="#">
+                <img src="{%static 'payments/images/whatsapp.png' %}" alt="">
+            </a>
+        </div>
+    </aside>
+
+   {%include "./homepage/header.html"%}
+   {%include "./homepage/work.html"%}
+   {%include "./homepage/route.html"%}
+   {%include "./homepage/traning.html"%}
+   {%include "./homepage/team.html" %}
+   {%include "./homepage/courses.html"%}
+   {%include "./homepage/contact.html"%} 
+
+{%endblock%}

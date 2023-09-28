@@ -1,0 +1,83 @@
+{%extends "payments/dashbord/base.html" %}
+{%load static%}
+{%block content%}
+<div class="container mb-5">
+  <div class="row">
+    <div class="col-lg-4">
+      <div class="card shadow border-0 rounded-corner">
+        <div class="card-header border-0">
+          <h2 class="mb-4 text-animation">
+              Total Users
+          </h2>
+       <div class="plans-shadow m-auto text-shadow-2 w-50 mb-4">
+          <h1 id="access-price" class="text-center" style="font-weight:bold;font-size:48px;">
+              100
+          </h1>
+       </div>
+      </div>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="card shadow border-0 rounded-corner">
+        <div class="card-header border-0">
+          <h2 class="mb-4 text-animation">
+              Recent Collection
+          </h2>
+       <div class="plans-shadow m-auto text-shadow-3 w-50 mb-4">
+          <h1 id="access-price" class="text-center" style="font-weight:bold;font-size:48px;">
+              $100
+          </h1>
+       </div>
+      </div>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="card shadow border-0 rounded-corner">
+        <div class="card-header border-0">
+          <h2 class="mb-4 text-animation">
+              Total Account
+          </h2>
+       <div class="plans-shadow m-auto text-shadow-1 w-50 mb-4">
+          <h1 id="access-price" class="text-center" style="font-weight:bold;font-size:48px;">
+              $100
+          </h1>
+       </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+<h4 class="py-3 breadcrumb-wrapper mb-4">Users</h4>
+<div class="card">
+  <h5 class="card-header">Table Basic</h5>
+  <div class="table-responsive text-nowrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Mobile</th>
+          <th>address</th>
+          <th>plan</th>
+          <th>amount</th>
+          <th>status</th>
+          <th>action</th>
+        </tr>
+      </thead>
+      <tbody class="table-border-bottom-0">
+        <tr>
+          <td>Albert Cook</td>
+          <td>Albert Cook</td>
+          <td>Albert Cook</td>
+          <td>Albert Cook</td>
+          <td>Albert Cook</td>
+          <td>Albert Cook</td>
+          <td>Albert Cook</td>
+          <td><button class="btn btn-danger">Delete</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{%endblock content%}

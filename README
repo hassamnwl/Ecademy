@@ -1,0 +1,19 @@
+# Setup
+- install python on you system by following this link -> https://www.python.org/ 
+- # create a enviroment
+    - pip install python-venv
+    - python -m venv env
+    
+- # Activating the enviroment
+    -cd /env/scripts/activate
+
+# installing the requirement 
+    - pip install -r requirement.txt
+
+ # start local server 
+    - python manage.py runserver
+
+# home page
+    - http://127.0.0.1:8000/ 
+# Login page
+    - http://127.0.0.1:8000/accounts/login/

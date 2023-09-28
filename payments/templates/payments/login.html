@@ -1,0 +1,38 @@
+{% extends "payments/base.html" %}
+{% load static %}
+{% block title %}Login{% endblock %}
+<hr>
+{% block content %}
+<header class="main-header">
+    <div class="container position-absolute p-5 " style="top:35%;left:50%;transform:translate(-50% , -10%);">
+        <div class="col-sm-6 mx-auto shadow border p-5" style="background-color:transparent;">
+            <form action="" method="post" novalidate>
+                {% csrf_token %}
+                {% for field in form %}
+                    <div class="form-group mb-4">
+                        <span class="text-white text-animation">
+                            {{ field.label_tag }}
+                        </span>
+                        <br>
+                        {% if field.help_text %}
+                            <small class="form-text text-muted">{{ field.help_text }}</small>
+                        {% endif %}
+                        {% if field.errors %}
+                            {% for error in field.errors %}
+                                <p class="text-danger">{{ error }}</p>
+                            {% endfor %}
+                        {% endif %}
+                        <br>
+                        {{ field }}
+                        
+                    </div>
+                {% endfor %}
+                <div class="mx-auto text-center">
+                    <button type="submit" class="btn button-89 text-white">Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</header>
+
+{% endblock %}
